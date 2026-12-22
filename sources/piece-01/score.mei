@@ -76,6 +76,14 @@
                <p>Set the repeats and endings (P0005)</p>
             </changeDesc>
          </change>
+         <change n="6" isodate="2026-12-22">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Set the score definition (P0012)</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -629,7 +637,7 @@
                               <labelAbbr xml:id="scoreDef-1-labelAbbr-1">Fl. I</labelAbbr>
                               <instrDef xml:id="scoreDef-1-instrDef-1"/>
                            </staffDef>
-                           <staffDef xml:id="seqgfvt" n="2" lines="5" clef.shape="G" clef.line="2" meter.count="6" meter.unit="8">
+                           <staffDef xml:id="seqgfvt" n="2" lines="5" clef.shape="G" clef.line="2" trans.diat="7" trans.semi="12" meter.count="6" meter.unit="8">
                               <label xml:id="scoreDef-1-label-2">Flöte II, Kleine Flöte</label>
                               <labelAbbr xml:id="scoreDef-1-labelAbbr-2">Fl. II</labelAbbr>
                               <instrDef xml:id="scoreDef-1-instrDef-2"/>
@@ -696,14 +704,12 @@
                            <instrDef xml:id="scoreDef-1-instrDef-12"/>
                         </staffDef>
                      </staffGrp>
-                     <staffGrp xml:id="sn1p0io" symbol="bracket">
-                        <staffGrp xml:id="sncwigb" symbol="brace" bar.thru="true">
-                           <label xml:id="scoreDef-1-label-15">Harfe</label>
-                           <labelAbbr xml:id="scoreDef-1-labelAbbr-13">Hrf.</labelAbbr>
-                           <instrDef xml:id="scoreDef-1-instrDef-13"/>
-                           <staffDef xml:id="sp66n12" n="13" lines="5" clef.shape="G" clef.line="2" meter.count="6" meter.unit="8"/>
-                           <staffDef xml:id="stegn4k" n="14" lines="5" clef.shape="F" clef.line="4" meter.count="6" meter.unit="8"/>
-                        </staffGrp>
+                     <staffGrp xml:id="sncwigb" symbol="brace" bar.thru="true">
+                        <label xml:id="scoreDef-1-label-15">Harfe</label>
+                        <labelAbbr xml:id="scoreDef-1-labelAbbr-13">Hrf.</labelAbbr>
+                        <instrDef xml:id="scoreDef-1-instrDef-13"/>
+                        <staffDef xml:id="sp66n12" n="13" lines="5" clef.shape="G" clef.line="2" meter.count="6" meter.unit="8"/>
+                        <staffDef xml:id="stegn4k" n="14" lines="5" clef.shape="F" clef.line="4" meter.count="6" meter.unit="8"/>
                      </staffGrp>
                      <staffGrp xml:id="sumdo5q" symbol="bracket" bar.thru="true">
                         <staffGrp xml:id="ssdsl03" symbol="brace">
@@ -4010,7 +4016,15 @@
                      <slur xml:id="s4lnxy9" curvedir="above" endid="#no2q8tt" startid="#nx78qcs"/>
                      <slur xml:id="s2tnun7" curvedir="above" endid="#n99xw27" startid="#n9aaa0x"/>
                   </measure>
-                  <scoreDef xml:id="scoredef-change-1"/>
+                  <scoreDef xml:id="scoredef-change-1" keysig="2s" meter.count="3" meter.unit="4">
+                     <staffGrp xml:id="scoredef-change-1-staffGrp-1">
+                        <staffDef xml:id="scoredef-change-1-staffDef-1" n="7" keysig="3s"/>
+                        <staffDef xml:id="scoredef-change-1-staffDef-2" n="8" keysig="3s"/>
+                        <staffDef xml:id="scoredef-change-1-staffDef-3" n="9" keysig="3s"/>
+                        <staffDef xml:id="scoredef-change-1-staffDef-4" n="11" keysig="0"/>
+                        <staffDef xml:id="scoredef-change-1-staffDef-5" n="12" keysig="0"/>
+                     </staffGrp>
+                  </scoreDef>
                   <scoreDef xml:id="srbevyt">
                      <staffGrp xml:id="staffGrp-2">
                         <staffDef xml:id="s1a5pnfg" n="2" trans.diat="7" trans.semi="12" keysig="2s"/>

@@ -16,3 +16,4 @@ timestamp,task_id,subtask_id,user_id,action,outcome,detail,command,version,input
 2026-12-22T10:53:21.835Z,P0005,S0001,297915765,claim_validation,accepted,,campaign.claimValidation,1,"{""task_id"":""P0005"",""subtask_id"":""S0001""}",15
 2026-12-22T10:53:49.175Z,P0005,S0001,297915765,submit_validation,accepted,pass,campaign.submitValidation,2,"{""task_id"":""P0005"",""subtask_id"":""S0001"",""verdict"":""pass""}",16
 2026-12-22T10:54:25.386Z,P0012,,297915765,claim_encoding,accepted,,campaign.claimTask,1,"{""task_id"":""P0012""}",17
+2026-12-22T10:57:17.410Z,P0012,,297915765,submit_encoding,accepted,,campaign.submitScoreDefinition,1,"{""task_id"":""P0012"",""movements"":1,""changes"":1}",18
