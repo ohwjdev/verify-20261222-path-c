@@ -43,3 +43,4 @@ timestamp,task_id,subtask_id,user_id,action,outcome,detail,command,version,input
 2026-12-22T12:57:25.495Z,P0014,,297915765,release_encoding,accepted,,campaign.abandon,1,"{""task_id"":""P0014"",""subtask_id"":""""}",42
 2026-12-22T12:58:27.347Z,P0014,,297915765,claim_encoding,accepted,,campaign.claimTask,1,"{""task_id"":""P0014""}",43
 2026-12-22T13:02:50.276Z,P0014,,297915765,release_encoding,accepted,,campaign.abandon,1,"{""task_id"":""P0014"",""subtask_id"":""""}",44
+2026-12-22T13:17:02.079Z,,,297915765,dispatch,rejected,T0009: It would replace the work of the piece's other tasks: a task of the whole file cannot stand beside page or segment tasks.,campaign.savePlan,1,"{""tasks"":[""P0001"",""P0002"",""P0003"",""P0004"",""P0005"",""P0006"",""P0007"",""P0008"",""P0009"",""P0010"",""P0011"",""P0012"",""P0013"",""P0014"",""P0016"",""P0017"",""P0018"",""T0001"",""T0002"",""T0003"",""T0004"",""T0005"",""T0006"",""T0007"",""T0008"",""T0009""]}",
