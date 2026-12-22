@@ -84,6 +84,14 @@
                <p>Set the score definition (P0012)</p>
             </changeDesc>
          </change>
+         <change n="7" isodate="2026-12-22">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Set the score definition (P0012)</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -637,7 +645,7 @@
                               <labelAbbr xml:id="scoreDef-1-labelAbbr-1">Fl. I</labelAbbr>
                               <instrDef xml:id="scoreDef-1-instrDef-1"/>
                            </staffDef>
-                           <staffDef xml:id="seqgfvt" n="2" lines="5" clef.shape="G" clef.line="2" trans.diat="7" trans.semi="12" meter.count="6" meter.unit="8">
+                           <staffDef xml:id="seqgfvt" n="2" lines="5" clef.shape="G" clef.line="2" meter.count="6" meter.unit="8">
                               <label xml:id="scoreDef-1-label-2">Flöte II, Kleine Flöte</label>
                               <labelAbbr xml:id="scoreDef-1-labelAbbr-2">Fl. II</labelAbbr>
                               <instrDef xml:id="scoreDef-1-instrDef-2"/>
