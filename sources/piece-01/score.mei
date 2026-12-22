@@ -26,6 +26,9 @@
             <application xml:id="app-uploaded-encoding">
                <name xml:id="name-2">Uploaded encoding</name>
             </application>
+            <application xml:id="app-mei-friend">
+               <name>mei-friend</name>
+            </application>
          </appInfo>
       </encodingDesc>
       <manifestationList xml:id="manifestationList-1">
@@ -98,6 +101,14 @@
             </respStmt>
             <changeDesc>
                <p>Set the score definition (P0013)</p>
+            </changeDesc>
+         </change>
+         <change n="9" isodate="2026-12-22">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Edit of T0002</p>
             </changeDesc>
          </change>
       </revisionDesc>
@@ -7213,12 +7224,6 @@
                      <dir xml:id="d5xn5oz2" place="above" staff="2" tstamp="1.000000">
                         <rend xml:id="rim78ot1" fontstyle="normal">Kl. Fl.</rend>
                      </dir>
-                     <dir xml:id="dexxzta" place="above" staff="1" tstamp="0.000000" type="segno">
-                        <rend xml:id="rsrl932" fontsize="150.00%" fontstyle="normal" halign="center">𝄋</rend>
-                     </dir>
-                     <dir xml:id="dd5ch" place="above" staff="15" tstamp="0.000000" type="segno">
-                        <rend xml:id="rdqihzr" fontsize="150.00%" fontstyle="normal" halign="center">𝄋</rend>
-                     </dir>
                      <tempo xml:id="t6wwji1" midi.bpm="120" place="above" staff="1" tstamp="1.000000" xml:lang="it">
                         <rend xml:id="ralxoyh" fontfam="FreeSerif" fontsize="150.00%" fontweight="bold">Walzer Nr. 1</rend>
                      </tempo>
@@ -7413,7 +7418,7 @@
                            <rest xml:id="r7bia82" dur="4"/>
                         </layer>
                      </staff>
-                     <dynam xml:id="dlq9n5s" place="below" staff="1" tstamp="3.000000" val="33">pp</dynam>
+                     <dynam xml:id="dlq9n5s" place="below" staff="1" tstamp="3.000000" val="33">ppp</dynam>
                      <slur xml:id="scwhrcd" curvedir="above" endid="#newwfst" startid="#nbnrrak"/>
                      <dynam xml:id="d5ddcag" place="below" staff="2" tstamp="3.000000" val="33">pp</dynam>
                      <slur xml:id="sz5v3gr" curvedir="above" endid="#n1nqyob" startid="#n32ap49"/>
