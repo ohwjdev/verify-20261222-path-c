@@ -23,8 +23,8 @@ P0011,,encoding_required,,,
 P0011,S0001,pending,,,
 P0012,,completed,297915765,2026-12-22T11:02:00.665Z,
 P0012,S0001,completed,,,pass|297915765|2026-12-22T11:03:04.949Z
-P0013,,validation_required,297915765,2026-12-22T11:04:27.065Z,
-P0013,S0001,validation_required,,,
+P0013,,completed,297915765,2026-12-22T11:04:27.065Z,
+P0013,S0001,completed,,,pass|297915765|2026-12-22T11:05:29.157Z
 P0014,,encoding_required,,,
 P0014,S0001,pending,,,
 P0015,,encoding_required,,,
