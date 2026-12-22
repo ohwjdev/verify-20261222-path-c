@@ -1,0 +1,110 @@
+schema_version: 3
+campaign:
+  name: "verify-20261222-path-c"
+  title: "Test: Donauwalzer from an existing encoding"
+  description: ""
+  instigator: "297915765"
+  repo_id: 1506966387
+  language: "en"
+  license: "CC-BY-4.0"
+automation:
+  central_repository: "lets-encode/lets-encode"
+  ref: "develop-reduced-workflow"
+  path: "scripts/coordinator.ts"
+source:
+  kind: "facsimile"
+  images:
+    - "sources/img/01.jpg"
+    - "sources/img/02.jpg"
+    - "sources/img/03.jpg"
+    - "sources/img/04.jpg"
+    - "sources/img/05.jpg"
+    - "sources/img/06.jpg"
+    - "sources/img/07.jpg"
+    - "sources/img/08.jpg"
+    - "sources/img/09.jpg"
+    - "sources/img/10.jpg"
+    - "sources/img/11.jpg"
+    - "sources/img/12.jpg"
+    - "sources/img/13.jpg"
+    - "sources/img/14.jpg"
+    - "sources/img/15.jpg"
+    - "sources/img/16.jpg"
+    - "sources/img/17.jpg"
+    - "sources/img/18.jpg"
+    - "sources/img/19.jpg"
+    - "sources/img/20.jpg"
+    - "sources/img/21.jpg"
+    - "sources/img/22.jpg"
+    - "sources/img/23.jpg"
+    - "sources/img/24.jpg"
+    - "sources/img/25.jpg"
+    - "sources/img/26.jpg"
+    - "sources/img/27.jpg"
+    - "sources/img/28.jpg"
+    - "sources/img/29.jpg"
+    - "sources/img/30.jpg"
+    - "sources/img/31.jpg"
+    - "sources/img/32.jpg"
+    - "sources/img/33.jpg"
+    - "sources/img/34.jpg"
+  header:
+    title: ""
+    composer: ""
+    publisher: ""
+    date: ""
+  rights_acknowledged: "1"
+pieces:
+  - id: "piece-01"
+    kind: "facsimile"
+    preparation: "measure-detection"
+    path: "sources/piece-01/score.mei"
+    encoding: "sources/piece-01/upload.mei"
+    zones:
+      - { surface: 1, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 2, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 3, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 4, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 5, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 6, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 7, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 8, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 9, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 10, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 11, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 12, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 13, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 14, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 15, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 16, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 17, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 18, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 19, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 20, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 21, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 22, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 23, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 24, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 25, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 26, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 27, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 28, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 29, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 30, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 31, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 32, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 33, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+      - { surface: 34, ulx: 0, uly: 0, lrx: 2550, lry: 3301 }
+    header:
+      title: "An der schönen blauen Donau"
+      composer: ""
+fragmentation:
+  strategy: "by-piece"
+  division: "segment"
+validation:
+  required_validations: 1
+  pass_threshold: 1
+  allow_self_validation: true
+locking:
+  stale_after_minutes: 1440
+  max_claims_per_person: 10
